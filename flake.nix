@@ -68,6 +68,7 @@
 
         modules = [
           ./cachy.nix
+
           {
             home.username = "erina";
             home.homeDirectory = "/home/erina";

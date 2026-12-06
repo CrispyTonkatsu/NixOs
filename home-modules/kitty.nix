@@ -2,14 +2,16 @@
 {
   programs.kitty = {
     enable = true;
-    font.name = "Hack";
+    font.name = "Paper Mono";
     package = if isNixOS then pkgs.kitty else null;
     themeFile = "ayu";
 
     settings = {
-      shell = if isNixOS then "${pkgs.nushell.outPath}/bin/nu" else "nu";
+      shell = if isNixOS then "${pkgs.nushell.outPath}/bin/nu" else "fish";
       linux_display_server = "wayland";
       remember_window_size = false;
+
+      window_padding_width = 36;
 
       background_opacity = "0.9";
       confirm_os_window_close = 0;
