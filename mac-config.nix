@@ -77,6 +77,7 @@
     casks = [
       "kitty"
       "firefox"
+      "vlc"
     ];
 
     # Optional: Automatically clean up Homebrew apps not declared here
