@@ -9,7 +9,7 @@
     settings = {
       shell = if isNixOS then "${pkgs.nushell.outPath}/bin/nu" else "fish";
       linux_display_server = "wayland";
-      remember_window_size = false;
+      remember_window_size = !isNixOS;
 
       window_padding_width = 36;
 
